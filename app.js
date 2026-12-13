@@ -852,7 +852,7 @@
       report('hint');   // the wrong thing: the child tries again
       G.skak = 1;
       nej();
-      say('Nej, den hör inte i soppan.', true);
+      say('Nej, inte den nu.', true);   /* also said for a thing of this soup at the wrong step */
       efter(1600, function () {
         if (G.fas !== 'laga') return;
         say(stegText(behov[0], behov[1]), true);

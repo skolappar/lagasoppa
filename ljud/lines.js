@@ -28,7 +28,7 @@ window.__ROST = {
  "ett": "lagasoppa-27",
  "två": "lagasoppa-28",
  "tre": "lagasoppa-29",
- "Nej, den hör inte i soppan.": "lagasoppa-30",
+ "Nej, inte den nu.": "lagasoppa-30",
  "Nu kokar soppan!": "lagasoppa-31",
  "Soppan är klar! Bra jobbat!": "lagasoppa-32",
  "Nu får du laga vad du vill!": "lagasoppa-33",
